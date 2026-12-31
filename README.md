@@ -1,6 +1,5 @@
 <div align="center">
 
-# Hey, I'm Murala Sai Ganesh 👋
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=1000&color=38BDF8&center=true&vCenter=true&width=620&height=42&lines=Python+%26+AI+Backend+Engineer;Turning+AI+Ideas+Into+Reliable+Production+Systems;Clean+APIs+%C2%B7+Applied+ML+%C2%B7+Evaluated+RAG" alt="Typing SVG" />
 
